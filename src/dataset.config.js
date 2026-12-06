@@ -1,4 +1,5 @@
 import { exhibitionConfig } from '@museumwnf/viewer-layout/dxa'
+import { legacyPaths } from './legacyPaths.js'
 import sponsorLogos from './sponsor-logos.json'
 
 // The whole declaration of this website: a DXA exhibition, whose pages,
@@ -6,11 +7,6 @@ import sponsorLogos from './sponsor-logos.json'
 // (`exhibitionConfig`, @museumwnf/viewer-layout/dxa). What is this
 // exhibition's own is below.
 
-
-// The projects whose item sheets still carry legacy's Explore-partner notice.
-export const noticeProjects = [
-  '928f5e0d-53e3-5f53-b9c2-5af389c30dd4', // Explore Islamic Art Collections
-]
 
 // This website's own chrome files (inventory-app#2233, D7): the logo, the
 // banners, the sibling-gallery tiles and the backgrounds, imported from the
@@ -35,7 +31,9 @@ export default exhibitionConfig({
   // together, and with the domain.
   origin: 'https://museumwithnofrontiers.github.io/the-use-of-colours-in-art',
 
-  noticeProjects,
+  // The old addresses of the legacy site (src/legacyPaths.js): old item,
+  // partner and collection-filter links resolve through this list.
+  legacyPaths,
 
   // The credits page's body.
   creditsBody: 'colours.credits.body',
