@@ -1,8 +1,8 @@
 // The old addresses of this exhibition's legacy site and the record each one
 // opens here: a fixed list kept in the site (Inventory Principles, "Old
 // legacy addresses are redirected from a fixed list kept in the site").
-// Written once, on 2026-12-06, from the data package's items, partners and tags
-// (171 items, 85 partners, 293 tags). The ids are stable across
+// Written once, on 2026-12-06, from the data package's items, partners, tags
+// and themes (171 items, 85 partners, 293 tags, 15 themes). The ids are stable across
 // re-imports, and a new record never has a legacy address, so the list
 // doesn't grow.
 //
@@ -10,7 +10,9 @@
 // segments joined by "/", lowercase. partners: "<country>/<legacy id>" of a
 // legacy partner page (/partner/… and /partner-objects/…), hidden partners
 // left out as before. tags: a legacy facet value in an old collection
-// address (?material=…), the tag's legacy id.
+// address (?material=…), the tag's legacy id. themes: a legacy theme
+// number in an old collection address (?theme=…&subtheme=…), legacy's
+// theme id, and the theme or sub-theme it names here.
 export const legacyPaths = Object.freeze({
   items: Object.freeze({
     "mwnf3/monuments/bar/at/mon11/8": "90f3066b-8d4a-516e-ae67-cf0eed88b9ef",
@@ -566,5 +568,22 @@ export const legacyPaths = Object.freeze({
     "type_21ac": "65c0a54d-bab9-5dc8-a6eb-cc9b58894901",
     "type_21b3": "df6c87e7-7d6c-5147-bd97-d8d7170ed291",
     "type_226f": "b7511262-28fa-54bc-a04c-888c815c5373",
+  }),
+  themes: Object.freeze({
+    "0": "ff42499d-1c90-5d25-a4a6-55ff7b917242",
+    "1": "1f017095-8e3e-52a0-b395-e5e6c5447615",
+    "2": "69307149-9a81-5f2e-98a4-e58f1b2b05a3",
+    "3": "4bb8b529-76a8-5c84-abaf-667ac043ec0a",
+    "4": "103e5a49-0d17-5f26-bb4b-53bf054167c8",
+    "5": "dc677af8-ab22-5a45-aa49-655d978e7365",
+    "7": "11bf29ca-c7ee-5d82-8565-1459dfae9402",
+    "8": "cfcb0e18-9ce2-524f-b1f8-391878bc5aee",
+    "9": "dde5f6b4-1f6d-5f5a-a610-354ad1697b75",
+    "10": "f12a2ac5-2f3e-5ea5-9bf3-5840abc095bc",
+    "11": "d0327372-a89a-5132-9dc8-81d313ac841e",
+    "12": "3062d0eb-92a1-5c62-8e39-26f7ee95395d",
+    "13": "850bc476-a718-531d-afc6-b642074d9598",
+    "14": "559b1c48-b8c9-5d02-b05c-2bf798c9222f",
+    "15": "a48edfa5-5dbe-57cc-a02c-2487f72e8567",
   }),
 })
