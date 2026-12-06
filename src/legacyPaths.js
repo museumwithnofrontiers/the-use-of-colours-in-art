@@ -13,6 +13,11 @@
 // address (?material=…), the tag's legacy id. themes: a legacy theme
 // number in an old collection address (?theme=…&subtheme=…), legacy's
 // theme id, and the theme or sub-theme it names here.
+// countries: a legacy country code in an old address (?country=uk) that is
+// not the country's ISO code, and the country id it stands for (pass 8, W1r;
+// read by viewer-core 2.37.0 and later), written on 2026-12-06 from the
+// package's countries.json. Left out: "ua", which is also an
+// ISO code here (new addresses carry ISO codes, and the ISO country wins).
 export const legacyPaths = Object.freeze({
   items: Object.freeze({
     "mwnf3/monuments/bar/at/mon11/8": "90f3066b-8d4a-516e-ae67-cf0eed88b9ef",
@@ -585,5 +590,16 @@ export const legacyPaths = Object.freeze({
     "13": "850bc476-a718-531d-afc6-b642074d9598",
     "14": "559b1c48-b8c9-5d02-b05c-2bf798c9222f",
     "15": "a48edfa5-5dbe-57cc-a02c-2487f72e8567",
+  }),
+  countries: Object.freeze({
+    "mc": "mkd",
+    "on": "omn",
+    "pa": "pse",
+    "qt": "qat",
+    "rm": "rou",
+    "sb": "srb",
+    "sw": "che",
+    "uc": "ukr",
+    "uk": "gbr",
   }),
 })
