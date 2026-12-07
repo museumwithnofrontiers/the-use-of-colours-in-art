@@ -14,7 +14,7 @@
     "namespace": "colours"
   },
   "dependencies": {
-    "@museumwnf/the-use-of-colours-in-art-data": "^1.0.50",
+    "@museumwnf/the-use-of-colours-in-art-data": "^1.0.51",
     "@museumwnf/viewer-core": "^3.1.0",
     "@museumwnf/viewer-i18n": "^7.2.0",
     "@museumwnf/viewer-layout": "^3.103.0",
